@@ -1,0 +1,8 @@
+ashfi;11;fdd;1200
+rahi;12;fdd;1200
+aa;11;aa;11
+aa;11;aa;11
+aa;11;aa;12
+ashfi;11;asd;12
+raihan;12;fgtu;1200
+raihan;13;fgtu;1200

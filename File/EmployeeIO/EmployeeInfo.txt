@@ -1,0 +1,5 @@
+ashfi;11;23;Male;manager;badda;1200
+Raihan;12;23;Male;manager;badda;1200
+aa;11;11;Male;aa;aa;11
+bb;12;12;Female;bb;bb;11
+bc;13;12;Female;bb;bb;11
